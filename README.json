@@ -326,7 +326,7 @@
                 "id": 4408504,
                 "language": "Java",
                 "license": null,
-                "last_commit": "2026-11-28T08:58:49Z",
+                "last_commit": "2026-11-28T16:35:49Z",
                 "open_issues": 112,
                 "owner": "JChemPaint",
                 "repo": "jchempaint",
@@ -433,10 +433,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-08-20T19:01:34Z",
-                "open_issues": 1304,
+                "open_issues": 1303,
                 "owner": "deepchem",
                 "repo": "deepchem",
-                "stars": 7166,
+                "stars": 7168,
                 "topics": [
                   "biology",
                   "deep-learning",
@@ -670,7 +670,7 @@
                 "open_issues": 58,
                 "owner": "ropensci",
                 "repo": "webchem",
-                "stars": 188,
+                "stars": 187,
                 "topics": [
                   "cas-number",
                   "chemical-information",
@@ -1053,7 +1053,7 @@
                 "open_issues": 61,
                 "owner": "volkamerlab",
                 "repo": "teachopencadd",
-                "stars": 1104,
+                "stars": 1105,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:54:34.715Z"
@@ -1222,7 +1222,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:33:16.916Z",
+    "last_updated": "2026-11-29T13:44:33.423Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Cheminformatics libraries and software.",
