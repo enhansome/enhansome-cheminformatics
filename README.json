@@ -47,7 +47,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-20T14:35:33Z",
-                "open_issues": 3,
+                "open_issues": 10,
                 "owner": "datamol-io",
                 "repo": "datamol",
                 "stars": 560,
@@ -76,8 +76,8 @@
                 "id": 37536320,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T10:55:34Z",
-                "open_issues": 724,
+                "last_commit": "2026-12-03T01:12:17Z",
+                "open_issues": 725,
                 "owner": "epam",
                 "repo": "Indigo",
                 "stars": 415,
@@ -280,7 +280,7 @@
                 "language": "Jupyter Notebook",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-23T01:34:08Z",
-                "open_issues": 45,
+                "open_issues": 46,
                 "owner": "3dmol",
                 "repo": "3Dmol.js",
                 "stars": 1040,
@@ -433,10 +433,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-08-20T19:01:34Z",
-                "open_issues": 1307,
+                "open_issues": 1308,
                 "owner": "deepchem",
                 "repo": "deepchem",
-                "stars": 7175,
+                "stars": 7178,
                 "topics": [
                   "biology",
                   "deep-learning",
@@ -461,10 +461,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-12T20:01:46Z",
-                "open_issues": 28,
+                "open_issues": 29,
                 "owner": "chemprop",
                 "repo": "chemprop",
-                "stars": 2541,
+                "stars": 2543,
                 "topics": [
                   "chemistry",
                   "drug-discovery",
@@ -646,6 +646,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T16:54:34.715Z"
+            },
+            {
+              "node_type": "item",
+              "title": "synomega",
+              "description": "Retrosynthesis and reaction-prediction toolkit (D-MPNN template classifier + RDKit) with single-step retro/forward prediction, multi-step route planning, a continuous synthesizability score, and multi-component evolution.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Retrosynthesis toolkit: single-step prediction, multi-step route planning, and a continuous synthesizability score",
+                "homepage": null,
+                "id": 1310881139,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-09-02T07:12:18Z",
+                "open_issues": 0,
+                "owner": "zbc0315",
+                "repo": "synomega",
+                "stars": 2,
+                "topics": []
+              },
+              "first_seen": "2026-12-03T04:15:44.291Z"
             }
           ],
           "description": null,
@@ -806,7 +827,7 @@
                 "open_issues": 129,
                 "owner": "mdtraj",
                 "repo": "mdtraj",
-                "stars": 746,
+                "stars": 747,
                 "topics": [
                   "dihedral-angles",
                   "mdtraj",
@@ -833,7 +854,7 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-20T10:27:44Z",
-                "open_issues": 45,
+                "open_issues": 46,
                 "owner": "prody",
                 "repo": "ProDy",
                 "stars": 562,
@@ -857,7 +878,7 @@
                 "id": 15514912,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T08:29:51Z",
+                "last_commit": "2026-12-02T23:09:32Z",
                 "open_issues": 219,
                 "owner": "cclib",
                 "repo": "cclib",
@@ -1222,7 +1243,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T23:06:35.444Z",
+    "last_updated": "2026-12-03T04:15:44.291Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Cheminformatics libraries and software.",
@@ -1230,11 +1251,11 @@
       "id": 73977763,
       "language": null,
       "license": null,
-      "last_commit": "2024-03-15T00:55:18Z",
-      "open_issues": 36,
+      "last_commit": "2026-12-02T16:19:45Z",
+      "open_issues": 34,
       "owner": "hsiaoyi0504",
       "repo": "awesome-cheminformatics",
-      "stars": 900,
+      "stars": 899,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1243,7 +1264,7 @@
         "chemistry"
       ]
     },
-    "original_repository_sha": "0e841736b611df8f173525c4f814a55945bc63c7",
+    "original_repository_sha": "07159d54458a04969cd229c283733ed89dd8bf01",
     "enhanced_repository": "enhansome/enhansome-cheminformatics",
     "enhanced_repository_description": null,
     "title": "Awesome Cheminformatics with stars"
